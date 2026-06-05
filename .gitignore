@@ -22,9 +22,6 @@ venv/
 *.aac
 *.ogg
 
-# Keep demo previews
-!demo/*.mp4
-
 # ── Test / scratch files ───────────────────────────────────────────────────────
 test_*
 scratch_*
