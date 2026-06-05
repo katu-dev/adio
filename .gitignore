@@ -1,0 +1,39 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+env/
+venv/
+.venv/
+.env
+
+# ── Generated video / audio outputs ───────────────────────────────────────────
+*.mp4
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+
+# Keep demo previews
+!demo/*.mp4
+
+# ── Test / scratch files ───────────────────────────────────────────────────────
+test_*
+scratch_*
+local/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
