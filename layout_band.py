@@ -1,5 +1,5 @@
 """
-layout_band.py — Band visualizer layout
+layout_band.py — Landscape visualizer layout (16:9)
   Centre band : cover art thumbnail (left) + spectrum waveform (right)
   Text         : title / artist below the band
   Vectorscope  : Lissajous L-vs-R in the bottom-left corner
@@ -220,9 +220,9 @@ def _render_vs_chunk(y_L: np.ndarray, y_R: np.ndarray,
 
 # ── Main entry point ──────────────────────────────────────────────────────────
 
-def generate_video_band(audio_path: str, output_path: str, color: str = None,
-                        width: int = 360, height: int = 640, fps: int = 24):
-    """Band layout: centred band (cover + spectrum) + title text + vectorscope."""
+def generate_video_landscape(audio_path: str, output_path: str, color: str = None,
+                             width: int = 1280, height: int = 720, fps: int = 24):
+    """Landscape layout (16:9): centred band (cover + spectrum) + title text + vectorscope."""
     banner()
 
     # ── Cover art + colour ────────────────────────────────────────────────────
